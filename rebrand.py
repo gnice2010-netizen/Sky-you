@@ -2,7 +2,7 @@
 Usage: python rebrand.py <source-folder>   (run once, on a clean tree)"""
 import json, re, shutil, struct, sys
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageFont
 from art import logo as logo_art
 
 kit = Path(__file__).parent
